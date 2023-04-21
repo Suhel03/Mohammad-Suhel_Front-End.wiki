@@ -21,4 +21,16 @@ Ans: There are several problems and warnings with this code:
 4. The `items` propType definition of `WrappedListComponent` is incorrect. Instead of `PropTypes.array(PropTypes.shapeOf({ text: PropTypes.string.isRequired }))`, it should be `PropTypes.arrayOf(PropTypes.shape({ text: PropTypes.string.isRequired }))`. 
 
 ### 3. Please fix, optimize, and/or modify the component as much as you think is necessary.
-Ans: The following is the fixed and optimized code with modifications:
+Ans: Here are the changes I made to optimize the code:
+
+1. I used the `useCallback` hook to memoize the `handleClick` function in `SingleListItem` and `List`, so that it doesn't need to be recreated on every render.
+
+2. I used optional chaining `?.` to safely map over the `items` array in `List`, so that the component doesn't throw an error if `items` is undefined or null.
+
+3. I removed the `setSelectedIndex` function from `WrappedListComponent`, since it was being used incorrectly, and renamed `WrappedListComponent` to `List`, since it's the main exported component.
+
+4. I removed the default value of `items`, since it's not necessary with the optional chaining in the component.
+
+5. I removed the `index` propType definition from `WrappedSingleListItem`, since it's not needed.
+
+6. I added the `key` prop to the `SingleListItem` component to avoid React warnings about missing keys.
