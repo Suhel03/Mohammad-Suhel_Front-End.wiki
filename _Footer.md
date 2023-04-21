@@ -1,6 +1,6 @@
-### Introduction
+## Introduction
 
-Based on the code given following are the answers:
+**Based on the code given following are the answers:
 
 1. Explain what the simple List component does.
 Ans: The code defines a React functional component called List that renders a list of items with a selectable single item. The list is rendered as an unordered list `<ul>` and each item is rendered as a list item `<li>`. When an item is clicked, its background color changes to green to indicate selection, and the onClickHandler function is called with the item's index as an argument.
@@ -19,4 +19,4 @@ Ans: There are several problems and warnings with this code:
 
 3. The items prop of WrappedListComponent is expected to be an array of objects with a text property, but it is defined as an array with a null default value. This means that the component will throw an error if it is rendered without any items.
 
-4. The items propType definition of WrappedListComponent is incorrect. Instead of PropTypes.array(PropTypes.shapeOf({ text: PropTypes.string.isRequired })), it should be PropTypes.arrayOf(PropTypes.shape({ text: PropTypes.string.isRequired })).
+4. The items propType definition of WrappedListComponent is incorrect. Instead of PropTypes.array(PropTypes.shapeOf({ text: PropTypes.string.isRequired })), it should be PropTypes.arrayOf(PropTypes.shape({ text: PropTypes.string.isRequired })).**
