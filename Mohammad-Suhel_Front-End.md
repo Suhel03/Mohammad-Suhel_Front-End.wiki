@@ -1,6 +1,6 @@
 # React Component Code Review
 
-### Based on the given code the following are the answers:
+### Based on the code given the following are the answers:
 
 **1. Explain what the simple `List` component does.**
 
