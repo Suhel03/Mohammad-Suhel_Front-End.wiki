@@ -1,6 +1,5 @@
 ### Optimized Code
-
-(`import React, { useState, useEffect, useCallback, memo } from 'react';
+    import React, { useState, useEffect, useCallback, memo } from 'react';
 import PropTypes from 'prop-types';
 
 const SingleListItem = memo(({ index, isSelected, onClickHandler, text }) => {
@@ -58,5 +57,4 @@ List.propTypes = {
 };
 
 export default List;
-`)
 
