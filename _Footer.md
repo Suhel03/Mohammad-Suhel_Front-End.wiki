@@ -3,7 +3,7 @@
 Based on the code given following are the answers:
 
 1. Explain what the simple List component does.
-Ans: The code defines a React functional component called List that renders a list of items with a selectable single item. The list is rendered as an unordered list (<ul>) and each item is rendered as a list item (<li>). When an item is clicked, its background color changes to green to indicate selection, and the onClickHandler function is called with the item's index as an argument.
+Ans: The code defines a React functional component called List that renders a list of items with a selectable single item. The list is rendered as an unordered list `<ul>` and each item is rendered as a list item `<li>`. When an item is clicked, its background color changes to green to indicate selection, and the onClickHandler function is called with the item's index as an argument.
 
 The component defines two sub-components: SingleListItem, which renders a single list item, and WrappedListComponent, which renders the list itself.
 
